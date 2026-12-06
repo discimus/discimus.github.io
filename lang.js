@@ -7,7 +7,7 @@ var LANG = {
       projects: 'Projetos'
     },
     hero: {
-      bio: 'I\'m an enthusiast about open source web applications and currently I\'m falling in love with .NET',
+      bio: 'I\'m an enthusiast about open source web applications and currently I\'m falling in love with .NET (and some vibecoding stuff)',
       statRepos: 'repositórios',
       statStars: 'stars',
       statFollowers: 'seguidores',
